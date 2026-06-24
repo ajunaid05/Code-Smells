@@ -1,0 +1,6 @@
+# Code Smell Detector
+# This project uses only standard Python libraries.
+# No external package installations are required!
+#
+# Requirements:
+# - Python 3.8 or higher (with Tkinter installed, which is bundled by default on Windows/macOS)

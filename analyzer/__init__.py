@@ -1,0 +1,1 @@
+# Code smell analyzer package
